@@ -1,0 +1,285 @@
+/* --- Configurações Globais --- */
+body {
+  background-color: #111827; /* Azul-escuro/preto de fundo */
+  color: #e5e7eb; /* Cor do texto principal (cinza claro) */
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- O Cabeçalho (Navbar) --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #1f2937; /* Cor da barra, um pouco mais clara */
+  border-bottom: 1px solid #374151;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.search-container {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* --- Estilo da Barra de Busca --- */
+#charName {
+  background-color: #374151; /* Fundo da caixa de busca */
+  border: 1px solid #4b5563;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+}
+
+#charName::placeholder {
+  color: #9ca3af;
+}
+
+/* --- Estilo do Botão de Busca --- */
+#searchButton {
+  background-color: #4f46e5; /* Azul/Roxo principal */
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#searchButton:hover {
+  background-color: #4338ca;
+}
+
+/* --- Conteúdo Principal --- */
+.main-content {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* --- Card de "Bem-vindo" (e de Erro) --- */
+.welcome-card {
+  background-color: #1f2937;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  max-width: 600px;
+  margin: 4rem auto;
+  border: 1px solid #374151;
+}
+
+.welcome-card h2 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+.welcome-card.error {
+  border-color: #ef4444; /* Vermelho para erros */
+  color: #fca5a5;
+}
+.welcome-card.error h3 {
+  color: #ef4444;
+}
+
+
+/* --- Layout dos Resultados --- */
+.results-container {
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* 1 parte para a esquerda, 2 para a direita */
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* --- Painel Esquerdo (Nome Grande) --- */
+.left-panel {
+  position: sticky; /* Fica fixo ao rolar */
+  top: 2rem; 
+}
+
+.left-panel h1 {
+  font-size: 4rem;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 1.1;
+  word-break: break-word; /* Quebra nomes muito longos */
+}
+
+/* --- Painel Direito (Card de Infos) --- */
+.right-panel-card {
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 2rem;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+
+.card-header h2 {
+  color: #ffffff;
+  margin: 0;
+}
+
+.tag {
+  background-color: #4f46e5;
+  color: #ffffff;
+  padding: 0.25rem 0.75rem;
+  border-radius: 99px; /* "Pílula" */
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.right-panel-card h4 {
+  color: #ffffff;
+  font-size: 1.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 0.5rem;
+}
+
+.right-panel-card p {
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.right-panel-card strong {
+  color: #9ca3af; /* Rótulos com cor mais suave */
+  margin-right: 0.5rem;
+}
+
+
+/* --- ADICIONAR ESTES ESTILOS AO SEU style.css --- */
+
+/* --- Estilos da Navegação --- */
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav-links a { /* Estiliza os actionLinks */
+  color: #9ca3af;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* Ajusta o espaçamento da navbar */
+.navbar {
+  justify-content: space-between;
+}
+.search-container {
+  /* Remove o 'flex: 1' se você o tinha, para dar espaço aos links */
+  flex-grow: 0; 
+}
+
+
+/* --- Estilos da Tela de Batalha --- */
+.battle-container {
+  max-width: 800px;
+  margin: 2rem auto;
+  background-color: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.battle-container h2 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+.battle-inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  margin: 2rem 0;
+}
+
+.battle-inputs span {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #9ca3af;
+}
+
+/* Reutiliza o estilo da barra de busca para os inputs da batalha */
+.battle-inputs #char1_name,
+.battle-inputs #char2_name {
+  background-color: #374151;
+  border: 1px solid #4b5563;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  width: 40%; /* Ajusta a largura */
+}
+
+/* Reutiliza o estilo do botão de busca */
+#battleButton {
+  background-color: #ef4444; /* Vermelho para "batalha" */
+  color: #ffffff;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-size: 1rem;
+}
+
+#battleButton:hover {
+  background-color: #dc2626;
+}
+
+/* --- Área de Resultado da Batalha --- */
+.battle-status {
+  margin-top: 2rem;
+  color: #9ca3af;
+  font-style: italic;
+}
+
+.battle-result {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #111827; /* Fundo mais escuro */
+  border-radius: 6px;
+  border: 1px solid #374151;
+  text-align: left;
+  line-height: 1.7;
+}
+
+.battle-result h4 {
+  color: #ffffff;
+  margin-top: 0;
+  border-bottom: 1px solid #374151;
+  padding-bottom: 0.5rem;
+}
+
+.battle-result.error {
+  color: #fca5a5;
+  border-color: #ef4444;
+}
+.battle-result.error h4 {
+  color: #ef4444;
+}
